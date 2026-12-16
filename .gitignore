@@ -1,7 +1,7 @@
 
 # Dohst23 
-assets_/
-
+assets/
+*.7z
 
 
 # Byte-compiled / optimized / DLL files

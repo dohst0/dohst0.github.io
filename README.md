@@ -15,7 +15,7 @@ dohst's personal website, (which also includes the amazonsmp website).
 ---
 
 <br>
-<p>Website Version 4.6.1-20261108 - Written and Maintained by <!-- ///////// and --> <a href="https://github.com/dohst0">Dohst</a></p>
+<p>Website Version 4.6.2-20261216 - Written and Maintained by <!-- ///////// and --> <a href="https://github.com/dohst0">Dohst</a></p>
 <p>Copyright &copy;<a href="https://github.com/dohst0">Dohst</a> 2022-2026, All Rights Reserved.</p>
 <br>
 
